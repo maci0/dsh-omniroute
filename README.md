@@ -224,6 +224,20 @@ Cordis `Context` beside the real HTTP carrier on an OS-assigned port, a route is
 driven over real HTTP with the settings write observed, disposing the fiber
 must withdraw every route, and no route exists until the trust fence is mounted.
 
+### Store compatibility
+
+The packaged plugin was tested with DSH 0.2.2-rc.4 on Linux with Node
+26.15.0. It installed into a new web profile, the host started on loopback,
+and an authenticated request to `/omniroute/models` returned the expected
+missing-credential error. After uninstall and restart, the same route
+returned HTTP 404. The composition tests exercise successful responses
+against a local test double.
+
+The plugin reads an OmniRoute API key through the DSH credentials service,
+with a process-environment fallback, and sends it to the configured
+OmniRoute origin. The smoke test used no key or live OmniRoute service.
+Exact compatibility evidence applies to the DSH release above.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).

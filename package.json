@@ -27,6 +27,11 @@
     "./package.json": "./package.json"
   },
   "dsh": {
+    "compatibility": {
+      "dshReleases": {
+        "0.2.2-rc.4": "compatible"
+      }
+    },
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
