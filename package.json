@@ -58,7 +58,7 @@
   "scripts": {
     "build": "bunx --bun tsc -p tsconfig.build.json",
     "test": "bun test",
-    "typecheck": "bunx --bun tsc -p tsconfig.json",
+    "typecheck": "bun check --no-script",
     "test:node": "node --test tests/*.test.*"
   },
   "engines": {
